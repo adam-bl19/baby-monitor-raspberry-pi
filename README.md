@@ -54,7 +54,7 @@ On the Pi:
 
 ```bash
 sudo apt install python3-venv python3-picamera2 libatlas-base-dev alsa-utils
-git clone https://github.com/adam-bl19/baby-monitor-rasberry-pi ~/baby_monitor
+git clone https://github.com/adam-bl19/baby-monitor-raspberry-pi ~/baby_monitor
 cd ~/baby_monitor
 python3 -m venv --system-site-packages venv   # system site-packages so picamera2 is visible
 source venv/bin/activate
